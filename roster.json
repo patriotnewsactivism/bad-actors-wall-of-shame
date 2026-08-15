@@ -68,6 +68,12 @@
         "role": "New Orleans Magistrate Judge",
         "status": "ALLEGATION",
         "blurb": "Signed the warrant against Reardon the same afternoon of the Nov 12, 2025 Allied Universal guard incident in which Reardon himself was struck and injured; the guard who hit him was never charged."
+      },
+      {
+        "name": "Chief Jeff McCutchen",
+        "role": "Oxford, MS Police Chief",
+        "status": "MIXED",
+        "blurb": "Named as a defendant alongside Capt. Sessums in Reardon v. Layton City, UT (D. Utah, filed March 2025). Record is genuinely mixed, not one-sided: he personally got Reardon a same-day copy of a police report after the July 2021 US Attorney's Office incident, but was also recorded referring to AUSA Bob Norman as \"blowhard Bob\" on the same call \u2014 included here for completeness, not as a villain."
       }
     ]
   },
@@ -176,6 +182,12 @@
         "role": "NOPD",
         "status": "ALLEGATION",
         "blurb": "Booked Reardon at the Jan 2026 retaliatory-arrest sequence, on a charge that was later dismissed under disposition code \"Refused \u2014 Law Enforcement Issue.\""
+      },
+      {
+        "name": "Capt. Hildon Sessums",
+        "role": "Oxford, MS Police Dept.",
+        "status": "ALLEGATION",
+        "blurb": "Named defendant, Reardon v. Layton City, UT et al. (D. Utah, filed March 2025), alongside Layton PD's Lt. Richins and Mark Arrington \u2014 an Oxford, MS officer pulled into a Utah federal suit."
       }
     ]
   },
@@ -218,6 +230,12 @@
         "role": "Referenced in multiple accounts",
         "status": "UNCORROBORATED",
         "blurb": "Hearsay allegations regarding evidence tampering are unconfirmed and included only as a flagged, uncorroborated claim."
+      },
+      {
+        "name": "Vidal & Savage",
+        "role": "Allied Universal security guards (coworkers of Jerome Ard)",
+        "status": "ALLEGATION",
+        "blurb": "Coworkers of the guard who struck Reardon with a flashlight on Nov 12, 2025; their accounts were the basis Officer Grady relied on to swear the affidavit against Reardon rather than against Ard, who was never charged."
       }
     ]
   }
