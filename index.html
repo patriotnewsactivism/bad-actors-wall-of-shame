@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bad Actors | The Wall of Shame — Don Matthews / American Injustice</title>
+<meta name="description" content="A documented, tiered record of officials and institutional actors named in Don Matthews' investigative journalism and the American Injustice case record.">
+<style>
+  :root {
+    --bg: #0a0a0c;
+    --card-bg: #14141a;
+    --card-border: #2a2a33;
+    --text: #e8e6e3;
+    --muted: #9a978f;
+    --accent: #ef4444;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    background-image: radial-gradient(circle at 50% 0%, #1a0e0e 0%, #0a0a0c 60%);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+  }
+  header {
+    text-align: center;
+    padding: 64px 20px 32px;
+    border-bottom: 1px solid var(--card-border);
+  }
+  header .eyebrow {
+    color: var(--accent);
+    letter-spacing: 0.2em;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+  header h1 {
+    font-size: clamp(2.2rem, 6vw, 4rem);
+    margin: 12px 0 8px;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+    color: #fff;
+    text-shadow: 0 0 40px rgba(239,68,68,0.35);
+  }
+  header .sub {
+    color: var(--muted);
+    max-width: 720px;
+    margin: 0 auto 28px;
+    font-size: 1.05rem;
+  }
+  .disclaimer {
+    max-width: 780px;
+    margin: 0 auto;
+    background: #1a1416;
+    border: 1px solid #3a2222;
+    border-radius: 10px;
+    padding: 18px 22px;
+    font-size: 0.88rem;
+    color: #cbb;
+    text-align: left;
+  }
+  .disclaimer strong { color: #fff; }
+  .legend {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin-top: 22px;
+    font-size: 0.8rem;
+  }
+  .legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--muted);
+  }
+  .legend .dot {
+    width: 10px; height: 10px; border-radius: 50%;
+  }
+  main { max-width: 1200px; margin: 0 auto; padding: 40px 20px 100px; }
+  .tier { margin-bottom: 56px; }
+  .tier-header { text-align: center; margin-bottom: 28px; }
+  .tier-num {
+    display: inline-block;
+    font-size: 0.72rem;
+    letter-spacing: 0.15em;
+    color: var(--accent);
+    font-weight: 800;
+    margin-bottom: 6px;
+  }
+  .tier-header h2 {
+    margin: 4px 0 6px;
+    font-size: 1.5rem;
+    color: #fff;
+  }
+  .tier-note {
+    color: var(--muted);
+    font-size: 0.92rem;
+    max-width: 640px;
+    margin: 0 auto;
+  }
+  .card-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+  }
+  .card {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    padding: 20px;
+    width: 300px;
+    transition: transform 0.15s, border-color 0.15s;
+  }
+  .card:hover {
+    transform: translateY(-3px);
+    border-color: #4a3030;
+  }
+  .card-t1 {
+    width: 340px;
+    border-color: #4a2020;
+    background: linear-gradient(160deg, #1a1012, #14141a);
+  }
+  .card-t2 { width: 320px; }
+  .status-badge {
+    display: inline-block;
+    font-size: 0.65rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    padding: 3px 9px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+  }
+  .card h3 {
+    margin: 0 0 2px;
+    font-size: 1.1rem;
+    color: #fff;
+  }
+  .card .role {
+    color: var(--muted);
+    font-size: 0.82rem;
+    margin-bottom: 10px;
+  }
+  .card .blurb {
+    font-size: 0.86rem;
+    color: #c9c6c0;
+    margin: 0;
+  }
+  footer {
+    text-align: center;
+    padding: 40px 20px 60px;
+    border-top: 1px solid var(--card-border);
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+  footer a { color: #e8b4b4; text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">We The People News &middot; American Injustice</div>
+  <h1>THE WALL OF SHAME</h1>
+  <p class="sub">A tiered, documented record of the officials and institutional actors named across Don Matthews' (Matthew Oliver Reardon's) reporting, litigation, and the book <em>American Injustice</em> — ranked by institutional power, not severity.</p>
+  <div class="disclaimer">
+    <strong>How to read this page.</strong> Entries are the author's own documented findings and allegations, not court verdicts of wrongdoing, except where a status explicitly says <strong>COURT-DOCUMENTED</strong> (meaning a specific court filing, transcript, or judicial finding is cited). <strong>CONFIRMED</strong> means multiple independent sources corroborate the claim. <strong>ALLEGATION</strong> is the author's own account, sourced but not independently adjudicated. <strong>UNCORROBORATED</strong> means exactly that — included for transparency, not asserted as fact. Ranking reflects each person's institutional position (elected office, judicial authority, command rank) at the time of the events described, not a claim about the severity of their conduct.
+  </div>
+  <div class="legend">
+    <span><span class="dot" style="background:#ef4444"></span>Confirmed</span>
+    <span><span class="dot" style="background:#f59e0b"></span>Court-documented</span>
+    <span><span class="dot" style="background:#eab308"></span>Allegation</span>
+    <span><span class="dot" style="background:#6b7280"></span>Uncorroborated</span>
+  </div>
+</header>
+<main>
+  
+      <section class="tier tier-1">
+        <div class="tier-header">
+          <span class="tier-num">TIER 1</span>
+          <h2>Tier 1 — County-Wide Elected Power</h2>
+          <p class="tier-note">Sheriffs, Circuit Judges, and Circuit Clerks — the officials with the broadest institutional control over the record.</p>
+        </div>
+        <div class="card-row">
+          
+        <div class="card card-t1">
+          <div class="card-top">
+            <span class="status-badge" style="background:#ef444422;color:#ef4444;border:1px solid #ef444466;">CONFIRMED</span>
+          </div>
+          <h3>Sheriff Joey "Buddy" East</h3>
+          <div class="role">Lafayette County Sheriff (elected 2020)</div>
+          <p class="blurb">Self-investigating signatory in the $34,000 Metro Narcotics Unit shortage; blocked Reardon's car and barred him from the courthouse; sought two civil commitments in a two-week window right after Reardon requested LCLEOA financial records; testified jail parking-lot video is "selectively preserved," directly contradicting his own earlier sworn claim that DUI-stop footage was "gone forever."</p>
+        </div>
+
+        <div class="card card-t1">
+          <div class="card-top">
+            <span class="status-badge" style="background:#f59e0b22;color:#f59e0b;border:1px solid #f59e0b66;">COURT-DOCUMENTED</span>
+          </div>
+          <h3>Circuit Judge Grady Tollison</h3>
+          <div class="role">Circuit Judge, 3rd Circuit Court District, MS</div>
+          <p class="blurb">Presided over the Nov 2022 probation revocation built on Deputy Beavers's disputed testimony (later vacated), then presided again over the July 2024 second revocation, sentencing Reardon to 2 more years in MDOC custody based on a toxicology result tied to a felony charge already dismissed weeks earlier — over Reardon's cited Williams v. State / Elkins v. State objection.</p>
+        </div>
+
+        <div class="card card-t1">
+          <div class="card-top">
+            <span class="status-badge" style="background:#f59e0b22;color:#f59e0b;border:1px solid #f59e0b66;">COURT-DOCUMENTED</span>
+          </div>
+          <h3>Circuit Clerk Jeff Busby</h3>
+          <div class="role">Lafayette County Circuit Clerk (elected 2019)</div>
+          <p class="blurb">A March 2024 letter shows he told Galveston, TX prosecutors about Reardon's DUI appeal status. A November 2025 sworn federal affidavit has him swearing under oath he never did. Both documents exist. Also implicated in the Metro Narcotics records-tampering chain — a deputy clerk who found Reardon's altered DUI file called Busby before calling anyone else.</p>
+        </div>
+
+        <div class="card card-t1">
+          <div class="card-top">
+            <span class="status-badge" style="background:#eab30822;color:#eab308;border:1px solid #eab30866;">ALLEGATION</span>
+          </div>
+          <h3>Chief Deputy Scott Mills</h3>
+          <div class="role">Lafayette Co. Sheriff's Dept. Chief Deputy</div>
+          <p class="blurb">Co-founder of LCLEOA alongside Sheriff East; one of the two officials who "discovered" the second $30,000 Metro Narcotics shortage in an internal review with an obvious conflict of interest. Refused to take Reardon's perjury complaint against Deputy Beavers over the phone in Aug 2023 — six days before the retaliatory Galveston arrest.</p>
+        </div>
+        </div>
+      </section>
+      <section class="tier tier-2">
+        <div class="tier-header">
+          <span class="tier-num">TIER 2</span>
+          <h2>Tier 2 — Judicial & Institutional Authority</h2>
+          <p class="tier-note">Other judges and department heads with direct control over Reardon's liberty, cases, or record.</p>
+        </div>
+        <div class="card-row">
+          
+        <div class="card card-t2">
+          <div class="card-top">
+            <span class="status-badge" style="background:#eab30822;color:#eab308;border:1px solid #eab30866;">ALLEGATION</span>
+          </div>
+          <h3>Judge Mickey Avent</h3>
+          <div class="role">Chancery/Justice Court Judge</div>
+          <p class="blurb">Signed the initial 2017 temporary restraining order sought by Mona Pittman on Phyllis Crowder's behalf.</p>
+        </div>
+
+        <div class="card card-t2">
+          <div class="card-top">
+            <span class="status-badge" style="background:#eab30822;color:#eab308;border:1px solid #eab30866;">ALLEGATION</span>
+          </div>
+          <h3>Judge Kelly Luther</h3>
+          <div class="role">Circuit Court Judge</div>
+          <p class="blurb">Denied Reardon's 2020 PCR motion without a hearing; assigned to the case after an alleged irregular judge swap from Kent Smith.</p>
+        </div>
+
+        <div class="card card-t2">
+          <div class="card-top">
+            <span class="status-badge" style="background:#f59e0b22;color:#f59e0b;border:1px solid #f59e0b66;">COURT-DOCUMENTED</span>
+          </div>
+          <h3>Judge Carolyn Bell</h3>
+          <div class="role">Lafayette Co. Justice Court Judge</div>
+          <p class="blurb">Met privately with sheriff's investigators before Reardon's May 2017 initial appearance, then set a $150,000 bond and refused to look at the bill-of-sale evidence that made the underlying charge's timeline a physical impossibility.</p>
+        </div>
+
+        <div class="card card-t2">
+          <div class="card-top">
+            <span class="status-badge" style="background:#eab30822;color:#eab308;border:1px solid #eab30866;">ALLEGATION</span>
+          </div>
+          <h3>Sheriff Jimmy Edwards</h3>
+          <div class="role">Union County, MS Sheriff</div>
+          <p class="blurb">Personally arrested Reardon June 1, 2026 for carrying a sign into the Justice Court and Courthouse; phone seized without a warrant.</p>
+        </div>
+
+        <div class="card card-t2">
+          <div class="card-top">
+            <span class="status-badge" style="background:#eab30822;color:#eab308;border:1px solid #eab30866;">ALLEGATION</span>
+          </div>
+          <h3>Police Chief D. Shumpert</h3>
+          <div class="role">Aberdeen, MS Police Chief</div>
+          <p class="blurb">Arrested Reardon at the federal building in Aberdeen on security staff's word alone, while Reardon was trying to file a §1983 complaint; case was routed to municipal, not federal, court.</p>
+        </div>
+
+        <div class="card card-t2">
+          <div class="card-top">
+            <span class="status-badge" style="background:#eab30822;color:#eab308;border:1px solid #eab30866;">ALLEGATION</span>
+          </div>
+          <h3>Judge Juana Marine Lombard</h3>
+          <div class="role">New Orleans Magistrate Judge</div>
+          <p class="blurb">Signed the warrant against Reardon the same afternoon of the Nov 12, 2025 Allied Universal guard incident in which Reardon himself was struck and injured; the guard who hit him was never charged.</p>
+        </div>
+        </div>
+      </section>
+      <section class="tier tier-3">
+        <div class="tier-header">
+          <span class="tier-num">TIER 3</span>
+          <h2>Tier 3 — Prosecutors & Conflicted Counsel</h2>
+          <p class="tier-note">Prosecutors and attorneys whose decisions shaped the charges and their outcomes.</p>
+        </div>
+        <div class="card-row">
+          
+        <div class="card card-normal">
+          <div class="card-top">
+            <span class="status-badge" style="background:#eab30822;color:#eab308;border:1px solid #eab30866;">ALLEGATION</span>
+          </div>
+          <h3>ADA Tiffany Kilpatrick</h3>
+          <div class="role">Assistant District Attorney</div>
+          <p class="blurb">Petitioned to revoke Reardon's probation using Deputy Beavers's disputed testimony while campaigning for Lafayette County Judge — using the case, on Reardon's account, as campaign leverage.</p>
+        </div>
+
+        <div class="card card-normal">
+          <div class="card-top">
+            <span class="status-badge" style="background:#eab30822;color:#eab308;border:1px solid #eab30866;">ALLEGATION</span>
+          </div>
+          <h3>AUSA Bob Norman</h3>
+          <div class="role">Assistant U.S. Attorney, Oxford, MS</div>
+          <p class="blurb">On-tape confrontation outside the Oxford U.S. Attorney's Office; an FBI-302 report tied to his office was later reported missing.</p>
+        </div>
+
+        <div class="card card-normal">
+          <div class="card-top">
+            <span class="status-badge" style="background:#eab30822;color:#eab308;border:1px solid #eab30866;">ALLEGATION</span>
+          </div>
+          <h3>Attorney Brennan Horan</h3>
+          <div class="role">Defense counsel, 2017</div>
+          <p class="blurb">Advised Reardon in a jail consultation room that signing the Tannehill restraining order without contesting it would help secure release; that order became a load-bearing legal instrument in the 2022 case five years later.</p>
+        </div>
+
+        <div class="card card-normal">
+          <div class="card-top">
+            <span class="status-badge" style="background:#f59e0b22;color:#f59e0b;border:1px solid #f59e0b66;">COURT-DOCUMENTED / ALLEGATION</span>
+          </div>
+          <h3>Attorney Rhea Tannehill</h3>
+          <div class="role">Attorney; husband of Oxford Mayor Robyn Tannehill</div>
+          <p class="blurb">The 2022 aggravated-stalking case's named victim's family; called the Metro Narcotics missing-money story "old news" to a reporter before it was ever publicly reported — a named-source, on-record claim of advance non-public knowledge.</p>
+        </div>
+
+        <div class="card card-normal">
+          <div class="card-top">
+            <span class="status-badge" style="background:#eab30822;color:#eab308;border:1px solid #eab30866;">ALLEGATION</span>
+          </div>
+          <h3>Attorney Mitchell Driskell</h3>
+          <div class="role">Attorney</div>
+          <p class="blurb">Joined Rhea Tannehill's law firm in August 2022, shortly before the second stalking prosecution.</p>
+        </div>
+
+        <div class="card card-normal">
+          <div class="card-top">
+            <span class="status-badge" style="background:#eab30822;color:#eab308;border:1px solid #eab30866;">ALLEGATION</span>
+          </div>
+          <h3>Attorney Bela J. Chain III</h3>
+          <div class="role">Appellee's counsel, MS Court of Appeals</div>
+          <p class="blurb">Represented the State's position in Reardon v. State, 2024-KM-00839-COA — reversed against the State in Feb 2026, directly contradicting Clerk Busby's own Nov 2025 federal affidavit.</p>
+        </div>
+        </div>
+      </section>
+      <section class="tier tier-4">
+        <div class="tier-header">
+          <span class="tier-num">TIER 4</span>
+          <h2>Tier 4 — Officers, Deputies & Investigators</h2>
+          <p class="tier-note">The officials who executed the stops, arrests, and testimony at the center of the record.</p>
+        </div>
+        <div class="card-row">
+          
+        <div class="card card-normal">
+          <div class="card-top">
+            <span class="status-badge" style="background:#eab30822;color:#eab308;border:1px solid #eab30866;">ALLEGATION</span>
+          </div>
+          <h3>Deputy Kandi Beavers</h3>
+          <div class="role">Lafayette Co. Sheriff's Deputy</div>
+          <p class="blurb">Her Nov 2022 revocation testimony that she had no prior knowledge of Reardon's FBI visit is disputed by a recorded call showing she was told in advance. Also the officer in his Feb 2021 DUI stop.</p>
+        </div>
+
+        <div class="card card-normal">
+          <div class="card-top">
+            <span class="status-badge" style="background:#f59e0b22;color:#f59e0b;border:1px solid #f59e0b66;">COURT-DOCUMENTED</span>
+          </div>
+          <h3>Officer William Osteen</h3>
+          <div class="role">Galveston, TX Police Officer</div>
+          <p class="blurb">A federal magistrate's own July 2026 report and recommendation states plainly: "The record shows that Osteen lied to Judge Tollison. That is disturbing." His affidavit claimed dilated eyes/slurred speech; his own sworn testimony months later said pinpoint pupils and rapid speech. A forced blood draw showed 0.00 alcohol.</p>
+        </div>
+
+        <div class="card card-normal">
+          <div class="card-top">
+            <span class="status-badge" style="background:#eab30822;color:#eab308;border:1px solid #eab30866;">ALLEGATION</span>
+          </div>
+          <h3>Major Alan Wilburn</h3>
+          <div class="role">Lafayette Co. Sheriff's Dept.</div>
+          <p class="blurb">One of four senior officers who arrested Reardon on the 2017 aggravated-stalking charge later disproven by a bill of sale.</p>
+        </div>
+
+        <div class="card card-normal">
+          <div class="card-top">
+            <span class="status-badge" style="background:#eab30822;color:#eab308;border:1px solid #eab30866;">ALLEGATION</span>
+          </div>
+          <h3>Lt. Jared/Jarrett Bundren</h3>
+          <div class="role">Lafayette Co. Sheriff's Dept. Investigator</div>
+          <p class="blurb">Built the 2017 stalking case's probable-cause affidavit from Facebook screenshots five days after a public dispute; the case's core factual theory doesn't appear anywhere in his own initiating report.</p>
+        </div>
+
+        <div class="card card-normal">
+          <div class="card-top">
+            <span class="status-badge" style="background:#eab30822;color:#eab308;border:1px solid #eab30866;">ALLEGATION</span>
+          </div>
+          <h3>Board President CJ Bright</h3>
+          <div class="role">Union County, MS Board of Supervisors</div>
+          <p class="blurb">Confronted Reardon on a public sidewalk during a First Amendment audit, admitting on camera he couldn't legally stop him — then the Board issued a preemptive profanity rule days later.</p>
+        </div>
+
+        <div class="card card-normal">
+          <div class="card-top">
+            <span class="status-badge" style="background:#eab30822;color:#eab308;border:1px solid #eab30866;">ALLEGATION</span>
+          </div>
+          <h3>Investigator Adam Fitz/Fitts</h3>
+          <div class="role">Union County Investigator</div>
+          <p class="blurb">Named by Reardon in the June 2026 Aberdeen federal-courthouse arrest sequence.</p>
+        </div>
+
+        <div class="card card-normal">
+          <div class="card-top">
+            <span class="status-badge" style="background:#eab30822;color:#eab308;border:1px solid #eab30866;">ALLEGATION</span>
+          </div>
+          <h3>Captain "SRQ" Lee</h3>
+          <div class="role">Aberdeen, MS Police Dept.</div>
+          <p class="blurb">Texted colleagues a link to Reardon's published report on his own arrest, captioned "Watch the video with us in it. Lol."</p>
+        </div>
+
+        <div class="card card-normal">
+          <div class="card-top">
+            <span class="status-badge" style="background:#eab30822;color:#eab308;border:1px solid #eab30866;">ALLEGATION</span>
+          </div>
+          <h3>Officer Junious Grady</h3>
+          <div class="role">NOPD</div>
+          <p class="blurb">Swore the affidavit against Reardon after the Nov 2025 Allied Universal guard incident, relying on the guard's coworkers as witnesses.</p>
+        </div>
+
+        <div class="card card-normal">
+          <div class="card-top">
+            <span class="status-badge" style="background:#eab30822;color:#eab308;border:1px solid #eab30866;">ALLEGATION</span>
+          </div>
+          <h3>Officer Victor Paz (#26091)</h3>
+          <div class="role">NOPD</div>
+          <p class="blurb">Declared Reardon "the aggressor" in the same incident where Reardon was the one hospitalized.</p>
+        </div>
+
+        <div class="card card-normal">
+          <div class="card-top">
+            <span class="status-badge" style="background:#eab30822;color:#eab308;border:1px solid #eab30866;">ALLEGATION</span>
+          </div>
+          <h3>Officer McIver (#00625)</h3>
+          <div class="role">NOPD</div>
+          <p class="blurb">Booked Reardon at the Jan 2026 retaliatory-arrest sequence, on a charge that was later dismissed under disposition code "Refused — Law Enforcement Issue."</p>
+        </div>
+        </div>
+      </section>
+      <section class="tier tier-5">
+        <div class="tier-header">
+          <span class="tier-num">TIER 5</span>
+          <h2>Tier 5 — Peripheral Actors</h2>
+          <p class="tier-note">Lower-authority roles named in the record; included for completeness, not equivalence with the tiers above.</p>
+        </div>
+        <div class="card-row">
+          
+        <div class="card card-normal">
+          <div class="card-top">
+            <span class="status-badge" style="background:#eab30822;color:#eab308;border:1px solid #eab30866;">ALLEGATION</span>
+          </div>
+          <h3>Tana Scoby</h3>
+          <div class="role">New Orleans City Attorney's office staff</div>
+          <p class="blurb">Claimed ignorance when a public-records request for footage of Reardon's own assault was denied.</p>
+        </div>
+
+        <div class="card card-normal">
+          <div class="card-top">
+            <span class="status-badge" style="background:#eab30822;color:#eab308;border:1px solid #eab30866;">ALLEGATION</span>
+          </div>
+          <h3>Jerome Ard</h3>
+          <div class="role">Allied Universal security guard</div>
+          <p class="blurb">Struck Reardon with a metal flashlight, splitting his head open — never charged.</p>
+        </div>
+
+        <div class="card card-normal">
+          <div class="card-top">
+            <span class="status-badge" style="background:#eab30822;color:#eab308;border:1px solid #eab30866;">ALLEGATION</span>
+          </div>
+          <h3>Lt. Richins</h3>
+          <div class="role">Layton, UT Police Dept.</div>
+          <p class="blurb">Named defendant in Reardon v. Layton City, filed District of Utah, March 2025.</p>
+        </div>
+
+        <div class="card card-normal">
+          <div class="card-top">
+            <span class="status-badge" style="background:#eab30822;color:#eab308;border:1px solid #eab30866;">ALLEGATION</span>
+          </div>
+          <h3>Mark Arrington</h3>
+          <div class="role">Layton, UT Police Dept.</div>
+          <p class="blurb">Named defendant in the same Utah federal suit.</p>
+        </div>
+
+        <div class="card card-normal">
+          <div class="card-top">
+            <span class="status-badge" style="background:#6b728022;color:#6b7280;border:1px solid #6b728066;">UNCORROBORATED</span>
+          </div>
+          <h3>Chad Mood</h3>
+          <div class="role">Role/incident unresolved</div>
+          <p class="blurb">Named in connection with a courtroom incident; which specific event and year is still being confirmed.</p>
+        </div>
+
+        <div class="card card-normal">
+          <div class="card-top">
+            <span class="status-badge" style="background:#6b728022;color:#6b7280;border:1px solid #6b728066;">UNCORROBORATED</span>
+          </div>
+          <h3>Timmy Pruitt</h3>
+          <div class="role">Referenced in multiple accounts</div>
+          <p class="blurb">Hearsay allegations regarding evidence tampering are unconfirmed and included only as a flagged, uncorroborated claim.</p>
+        </div>
+        </div>
+      </section>
+</main>
+<footer>
+  Compiled from the primary-source record behind <a href="https://donmatthews.live">donmatthews.live</a> and the book <em>American Injustice</em>.
+  &middot; <a href="https://wtpnews.org">We The People News</a>
+  &middot; <a href="https://badactors.online">Bad Actors (the album)</a>
+</footer>
+</body>
+</html>
